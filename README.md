@@ -35,6 +35,7 @@ An intelligent web-based application that personalizes learning by analyzing use
 ## Certifications  
 NPTEL – Internet of Things  
 NPTEL – Fuzzy Sets, Logic and Systems  
+NPTEL - Programming in Java
 
 ## Contact  
 **Email:**  jaisreebalashanmugam7@gmail.com  
